@@ -1,0 +1,33 @@
+# Build output and local links into FO76Variants (see README, "Aufbau")
+build/
+.xmake/
+lib
+toolchains
+xmake-repo
+__pycache__/
+*.pyc
+
+# Test packages hold Fallout 76 game files: never upload them
+dist/
+
+# No game files or binaries in this repo
+*.ba2
+*.bsa
+*.esm
+*.esp
+*.esl
+*.nif
+*.hkx
+*.hkt
+*.bgsm
+*.bgem
+*.dds
+*.xwm
+*.fuz
+*.wav
+*.strings
+*.dlstrings
+*.ilstrings
+*.dll
+*.pdb
+*.exe
